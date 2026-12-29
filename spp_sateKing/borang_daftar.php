@@ -1,7 +1,7 @@
 <?php
 //Navigasi dan banner
 include ("nav.php");
-include ("header.php")
+include ("header.php");
 ?>
 <html>
 <style>
